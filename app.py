@@ -1,6 +1,6 @@
 import streamlit as st
 
-st.title("Word Counter")
+st.title("My Advanced Word Counter")
 
 text = st.text_area("Enter your text")
 
